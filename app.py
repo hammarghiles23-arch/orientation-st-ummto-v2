@@ -1153,7 +1153,7 @@ if st.session_state.mode == "accueil":
             st.rerun()
     st.markdown("---")
     st.markdown("### 📞 Contact & Club Scientifique")
-    st.info("🏛️ **Club Scientifique Geek Tronic — UMMTO** (Campus Hasnaoua, Tizi-Ouzou)\n\n📧 **Email :** club.geektronic.ummto@gmail.com | 📱 **Instagram / Facebook :** @geektronic.ummto")
+    st.info("🏛️ **Club Scientifique Geek Tronic — UMMTO** (Campus Hasnaoua, Tizi-Ouzou)\n\n📸 **Instagram :** @geektronic.ummto\n\n📘 **Facebook :** Club Scientifique Geek Tronic - UMMTO\n\n📧 **Gmail :** club.geektronic.ummto@gmail.com")
 elif st.session_state.mode == "catalogue":
 
 
@@ -1677,7 +1677,7 @@ if st.session_state.mode == "test":
 
 
 
-elif st.session_state.mode == "test":
+if st.session_state.mode == "test":
 
 
 
@@ -1715,7 +1715,7 @@ if st.session_state.mode == "test":
 
     ans = st.session_state.setdefault("answers", {})
 
-elif st.session_state.mode == "test":
+if st.session_state.mode == "test":
 
 
 
@@ -1808,7 +1808,7 @@ if st.session_state.mode == "test":
 
 
 
-elif st.session_state.mode == "test":
+if st.session_state.mode == "test":
 
 
 
@@ -1846,7 +1846,7 @@ if st.session_state.mode == "test":
 
     ans = st.session_state.setdefault("answers", {})
 
-elif st.session_state.mode == "test":
+if st.session_state.mode == "test":
 
 
 
@@ -1902,7 +1902,7 @@ if st.session_state.mode == "test":
 
         ans = st.session_state.setdefault("answers", {})
 
-elif st.session_state.mode == "test":
+if st.session_state.mode == "test":
 
 
     step = st.session_state.step
