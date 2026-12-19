@@ -2275,6 +2275,7 @@ if st.session_state.mode == "accueil":
             st.rerun()
     st.markdown("---")
     st.info("🏛️ **Club Scientifique Geek Tronic — UMMTO** (Campus Hasnaoua, Tizi-Ouzou)\n\n📸 **Instagram :** @geektronic.ummto\n\n📘 **Facebook :** Club Scientifique Geek Tronic - UMMTO\n\n📧 **Gmail :** club.geektronic.ummto@gmail.com")
+    st.stop()
 elif st.session_state.mode == "catalogue":
 
 
