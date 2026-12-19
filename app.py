@@ -2261,53 +2261,19 @@ if "mode" not in st.session_state:
     st.session_state.mode = "accueil"
 
 if st.session_state.mode == "accueil":
-
-    if False:
-
-        c_l, c_m, c_r = st.columns([1, 2, 1])
-
-        with c_m:
-
-            st.image("sponsor_gt.png", use_container_width=True)
-
-    st.markdown("<h1 style='text-align:center;'>🎓 Guide Orientation ST - UMMTO</h1>", unsafe_allow_html=True)
-
-    st.markdown("<p style='text-align:center; color:#64748b;'>Faculté des Sciences et des Sciences Appliquées • Université Mouloud Mammeri de Tizi-Ouzou</p>", unsafe_allow_html=True)
-
-    st.write("")
-
-    col1, col2 = st.columns(2)
-
-    with col1:
-
+    c1, c2 = st.columns(2)
+    with c1:
         if st.button("🚀 Commencer mon orientation personnalisée", use_container_width=True):
-
             st.session_state.mode = "test"
-
             st.session_state.step = 1
-
             st.session_state.answers = {}
-
             st.rerun()
-
-    with col2:
-
+    with c2:
         if st.button("📚 Connaître toutes les spécialités L2 ST (Catalogue UMMTO)", use_container_width=True):
-
             st.session_state.mode = "catalogue"
-
             st.session_state.cat_spec = None
-
-            st.session_state.cat_rubrique = None
-
-            st.session_state.cat_sem = None
-
             st.rerun()
-
     st.markdown("---")
-
-    st.markdown("### 📞 Contact & Club Scientifique")
-
     st.info("🏛️ **Club Scientifique Geek Tronic — UMMTO** (Campus Hasnaoua, Tizi-Ouzou)\n\n📸 **Instagram :** @geektronic.ummto\n\n📘 **Facebook :** Club Scientifique Geek Tronic - UMMTO\n\n📧 **Gmail :** club.geektronic.ummto@gmail.com")
 elif st.session_state.mode == "catalogue":
 
